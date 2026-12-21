@@ -4,6 +4,7 @@
  ## 💻
 <div fstyle="display: inline_block"><br>
   <a href="https://windows.com"> <img align="center" alt="Windows" height="43" width="43"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
+   <a href="https://www.linux.org/"> <img align="center" alt="Windows" height="43" width="43"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
   <a href="https://android.com"> <img align="center" alt="Android" height="43" width="43"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" />
   <a href="https://github.com/dotnet" target="_blank"><img align="center" alt="C#" height="43" width="43" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
   <a href="https://en.wikipedia.org/wiki/C%2B%2B" target="_blank"><img align="center" alt="C++" height="43" width="43" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
